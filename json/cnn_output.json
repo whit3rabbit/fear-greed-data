@@ -1,16 +1,16 @@
 {
   "fear_and_greed": {
-    "score": 22.9428571428571,
+    "score": 22.0571428571429,
     "rating": "extreme fear",
-    "timestamp": "2026-12-15T16:20:03+00:00",
-    "previous_close": 23.9428571428571,
-    "previous_1_week": 29.2857142857143,
-    "previous_1_month": 37.3714285714286,
-    "previous_1_year": 49.314285714285724
+    "timestamp": "2026-12-16T09:26:01+00:00",
+    "previous_close": 22.0857142857143,
+    "previous_1_week": 27.9142857142857,
+    "previous_1_month": 31.0673189823875,
+    "previous_1_year": 46.4
   },
   "fear_and_greed_historical": {
-    "timestamp": 1797351603000.0,
-    "score": 22.9428571428571,
+    "timestamp": 1797413161000.0,
+    "score": 22.0571428571429,
     "rating": "extreme fear",
     "data": [
       {
@@ -7390,19 +7390,24 @@
       },
       {
         "x": 1797292800000.0,
-        "y": 23.0285714285714,
+        "y": 22.0571428571429,
         "rating": "extreme fear"
       },
       {
-        "x": 1797351603000.0,
-        "y": 22.9428571428571,
+        "x": 1797379200000.0,
+        "y": 22.0571428571429,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797413161000.0,
+        "y": 22.0571428571429,
         "rating": "extreme fear"
       }
     ]
   },
   "market_momentum_sp500": {
-    "timestamp": 1797351031000.0,
-    "score": 1.6,
+    "timestamp": 1797370499000.0,
+    "score": 1.2,
     "rating": "extreme fear",
     "data": [
       {
@@ -14777,19 +14782,19 @@
       },
       {
         "x": 1797292800000.0,
-        "y": 6968.42,
+        "y": 6893.46,
         "rating": "extreme greed"
       },
       {
-        "x": 1797351031000.0,
-        "y": 6968.42,
+        "x": 1797370499000.0,
+        "y": 6893.46,
         "rating": "extreme greed"
       }
     ]
   },
   "market_momentum_sp125": {
-    "timestamp": 1797351031000.0,
-    "score": 1.6,
+    "timestamp": 1797370499000.0,
+    "score": 1.2,
     "rating": "extreme fear",
     "data": [
       {
@@ -22164,19 +22169,19 @@
       },
       {
         "x": 1797292800000.0,
-        "y": 7552.29248,
+        "y": 7551.6928,
         "rating": "extreme greed"
       },
       {
-        "x": 1797351031000.0,
-        "y": 7552.29248,
+        "x": 1797370499000.0,
+        "y": 7551.6928,
         "rating": "extreme greed"
       }
     ]
   },
   "stock_price_strength": {
-    "timestamp": 1797350721000.0,
-    "score": 35.4,
+    "timestamp": 1797379199000.0,
+    "score": 34.4,
     "rating": "fear",
     "data": [
       {
@@ -29555,15 +29560,20 @@
         "rating": "extreme fear"
       },
       {
-        "x": 1797350721000.0,
-        "y": -6.67574816616011,
+        "x": 1797292800000.0,
+        "y": -6.94716440448542,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797379199000.0,
+        "y": -6.94716440448542,
         "rating": "extreme fear"
       }
     ]
   },
   "stock_price_breadth": {
-    "timestamp": 1797350738000.0,
-    "score": 45,
+    "timestamp": 1797379191000.0,
+    "score": 43.8,
     "rating": "fear",
     "data": [
       {
@@ -36942,15 +36952,20 @@
         "rating": "extreme greed"
       },
       {
-        "x": 1797350738000.0,
-        "y": 471.716483926135,
+        "x": 1797292800000.0,
+        "y": 458.753309583204,
+        "rating": "extreme greed"
+      },
+      {
+        "x": 1797379191000.0,
+        "y": 458.753309583204,
         "rating": "extreme greed"
       }
     ]
   },
   "put_call_options": {
-    "timestamp": 1797350731000.0,
-    "score": 10.4,
+    "timestamp": 1797371910000.0,
+    "score": 12.6,
     "rating": "extreme fear",
     "data": [
       {
@@ -44324,14 +44339,19 @@
         "rating": "extreme fear"
       },
       {
-        "x": 1797350731000.0,
-        "y": 0.896160756621445,
+        "x": 1797292800000.0,
+        "y": 0.890424381513155,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797371910000.0,
+        "y": 0.890424312893203,
         "rating": "extreme fear"
       }
     ]
   },
   "market_volatility_vix": {
-    "timestamp": 1797350716000.0,
+    "timestamp": 1797413161000.0,
     "score": 50,
     "rating": "neutral",
     "data": [
@@ -51707,18 +51727,23 @@
       },
       {
         "x": 1797292800000.0,
-        "y": 25.22,
+        "y": 25.4,
         "rating": "fear"
       },
       {
-        "x": 1797350716000.0,
-        "y": 25.22,
-        "rating": "fear"
+        "x": 1797379200000.0,
+        "y": 24.24,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797413161000.0,
+        "y": 24.24,
+        "rating": "extreme fear"
       }
     ]
   },
   "market_volatility_vix_50": {
-    "timestamp": 1797350716000.0,
+    "timestamp": 1797413161000.0,
     "score": 50,
     "rating": "neutral",
     "data": [
@@ -59094,19 +59119,24 @@
       },
       {
         "x": 1797292800000.0,
-        "y": 20.7794,
+        "y": 20.783,
         "rating": "extreme fear"
       },
       {
-        "x": 1797350716000.0,
-        "y": 20.7794,
+        "x": 1797379200000.0,
+        "y": 20.9676,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797413161000.0,
+        "y": 20.9676,
         "rating": "extreme fear"
       }
     ]
   },
   "junk_bond_demand": {
-    "timestamp": 1797350727000.0,
-    "score": 7.8,
+    "timestamp": 1797382800000.0,
+    "score": 4.4,
     "rating": "extreme fear",
     "data": [
       {
@@ -66485,15 +66515,20 @@
         "rating": "extreme fear"
       },
       {
-        "x": 1797350727000.0,
-        "y": 1.30718307932288,
+        "x": 1797292800000.0,
+        "y": 1.31879190623748,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797382800000.0,
+        "y": 1.31879190623748,
         "rating": "extreme fear"
       }
     ]
   },
   "safe_haven_demand": {
-    "timestamp": 1797351603000.0,
-    "score": 11,
+    "timestamp": 1797368399000.0,
+    "score": 8,
     "rating": "extreme fear",
     "data": [
       {
@@ -73867,8 +73902,13 @@
         "rating": "extreme fear"
       },
       {
-        "x": 1797351603000.0,
-        "y": -7.259023450740459,
+        "x": 1797292800000.0,
+        "y": -8.30248426445375,
+        "rating": "extreme fear"
+      },
+      {
+        "x": 1797368399000.0,
+        "y": -8.30384358805434,
         "rating": "extreme fear"
       }
     ]
